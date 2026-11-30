@@ -13,6 +13,8 @@ Argomenti dell’unità:
 - [X] return e None: restituire non è stampare.
 - [X] Il modulo e la funzione main(), ordine di esecuzione.
 - [X] Funzioni che chiamano funzioni e stack delle chiamate.
+- [X] Funzioni ricorsive: caso base, passo ricorsivo, discesa e risalita dello stack.
+- [X] Ricorsione e iterazione a confronto.
 
 Organizzazione dei materiali:
 
