@@ -1,0 +1,20 @@
+### Unità Didattica 02 — Le condizioni e la funzione SE
+
+**Classe 1TRED · Informatica · Anno scolastico 2026/2027**
+
+L’unità introduce le condizioni e gli operatori logici, rappresentati con i diagrammi di flusso. Li applica poi in Google Fogli con la funzione SE.
+
+Argomenti dell’unità:
+
+- Condizioni: affermazioni vere o false, valore booleano.
+- Operatori di confronto in Google Fogli: =, <>, >, <, >=, <=.
+- Il rombo nei diagrammi di flusso: ramo vero e ramo falso, condizioni annidate.
+- Operatori logici AND, OR e NOT: tabelle di verità e collegamento con gli insiemi.
+- Priorità degli operatori, doppia negazione e leggi di De Morgan.
+- La funzione SE in Google Fogli, anche con E, O, NON e SE annidata.
+- Errori tipici nella scrittura delle formule.
+
+Materiale disponibile:
+
+- **[1TRED_Informatica_UD02_L01.pdf](1TRED_Informatica_UD02_L01.pdf)**: definizione e caratteristiche delle condizioni, operatori di confronto, il rombo e le condizioni annidate; operatori logici AND, OR e NOT con tabelle di verità, priorità e regole; funzione SE semplice, con AND, con OR e annidata in Google Fogli, errori tipici, esercizi con soluzioni.
+- **[UD02_L01_EserciziCondizioniSE.xlsx](UD02_L01_EserciziCondizioniSE.xlsx)**: foglio di calcolo con i quattro esercizi della lezione 01 da completare con la funzione SE (con O, con E, con NON e SE annidata) e un foglio con le soluzioni.
