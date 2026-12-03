@@ -14,6 +14,9 @@ Argomenti dell’unità:
 - [X] Metodi remove(), pop(), index(), count(), sort(), reverse(), copy() e clear(); l’operatore in.
 - [X] La lista come stack: regola LIFO e confronto con lo stack delle chiamate.
 - [X] Modulo random e funzione randint(); creare una lista di numeri casuali.
+- [X] Stringhe: indici e slicing, immutabilità, operatori + * e in.
+- [X] Funzioni len(), str(), int(), float(), ord() e chr(); metodi delle stringhe (maiuscole e minuscole, strip(), replace(), find(), count(), split() e join()).
+- [X] Esercitazione per la verifica: stringhe, stack delle chiamate ricorsive e liste passate alle funzioni.
 
 Organizzazione dei materiali:
 
