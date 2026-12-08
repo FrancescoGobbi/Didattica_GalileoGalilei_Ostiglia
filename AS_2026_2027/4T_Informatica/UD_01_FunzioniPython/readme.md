@@ -15,6 +15,7 @@ Argomenti dell’unità:
 - [X] Funzioni che chiamano funzioni e stack delle chiamate.
 - [X] Funzioni ricorsive: caso base, passo ricorsivo, discesa e risalita dello stack.
 - [X] Ricorsione e iterazione a confronto.
+- [X] Esercitazione per la verifica: comprensione del codice di funzioni chiamate dal main(), stack delle chiamate ricorsive e scrittura di funzioni.
 
 Organizzazione dei materiali:
 
