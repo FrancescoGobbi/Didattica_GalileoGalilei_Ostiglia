@@ -21,6 +21,6 @@ Argomenti dell’unità:
 Organizzazione dei materiali:
 
 - **[Slide](Slide/)**: lezioni in PDF con spiegazioni, schemi, esempi di codice ed esercizi di applicazione.
-- **[Esercizi](Esercizi/)**: notebook Jupyter (`.ipynb`) con codice eseguibile, spiegazioni, esempi guidati ed esercizi da completare.
+- **[Esercizi](Esercizi/)**: notebook Jupyter (`.ipynb`) con codice eseguibile, spiegazioni, esempi guidati ed esercizi da completare; esercizi di ripasso svolti alla LIM in PDF.
 
 Le lezioni e i notebook seguono la stessa numerazione, per affiancare lo studio della teoria alle attività pratiche.
