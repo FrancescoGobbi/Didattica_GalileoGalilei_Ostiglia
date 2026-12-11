@@ -17,4 +17,4 @@ Argomenti dell’unità:
 Materiale disponibile:
 
 - **[1TRED_Informatica_UD02_L01.pdf](1TRED_Informatica_UD02_L01.pdf)**: definizione e caratteristiche delle condizioni, operatori di confronto, il rombo e le condizioni annidate; operatori logici AND, OR e NOT con tabelle di verità, priorità e regole; funzione SE semplice, con AND, con OR e annidata in Google Fogli, errori tipici, esercizi con soluzioni.
-- **[UD02_L01_EserciziCondizioniSE.xlsx](UD02_L01_EserciziCondizioniSE.xlsx)**: foglio di calcolo con i quattro esercizi della lezione 01 da completare con la funzione SE (con O, con E, con NON e SE annidata) e un foglio con le soluzioni.
+- **[UD02_L01_EserciziCondizioniSE.xlsx](UD02_L01_EserciziCondizioniSE.xlsx)**: foglio di calcolo con i quattro esercizi della lezione 01 svolti con la funzione SE (con O, con E, con NON e SE annidata) e un foglio con le soluzioni; per gli esercizi 3 e 4 anche una formula alternativa, per gli esercizi 1 e 4 le espressioni logiche delle condizioni.
