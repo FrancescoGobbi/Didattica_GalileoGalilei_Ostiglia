@@ -2,7 +2,7 @@
 
 **Classe 1C INFO · Sistemi e Reti di Comunicazione · Anno scolastico 2026/2027**
 
-L’unità mostra come testo e immagini vengono trasformati in sequenze di bit. Collega poi i codici dei caratteri al passaggio dall’analogico al digitale e alla rappresentazione delle immagini con i pixel.
+Qui si vede come testo e immagini diventano sequenze di bit. Si parte dai codici dei caratteri, poi si passa dall’analogico al digitale e alle immagini fatte di pixel. Infine si arriva a suoni e video, a quanto pesano i file e a come si comprimono.
 
 Argomenti dell’unità:
 
@@ -13,7 +13,11 @@ Argomenti dell’unità:
 - Segnale analogico e digitale; campionamento e quantizzazione.
 - Pixel, immagini in bianco e nero, scala di grigio e colore RGB a 24 bit.
 - Risoluzione e spazio in memoria, dpi e megapixel; interpolazione e filtri.
+- Suono digitale: frequenza di campionamento, profondità di bit e peso di un file audio.
+- Video digitale: fotogrammi, frame rate, risoluzione e scansione progressiva e interlacciata.
+- Compressione lossy e lossless, fattore di compressione; PNG, JPEG, WebP, mp3, bit rate e streaming.
 
 Materiale disponibile:
 
-- **[1C_INFO_InformaticaEReti_UD02_L01.pdf](1C_INFO_InformaticaEReti_UD02_L01.pdf)**: codifica digitale di testo e immagini; codice ASCII, caratteri di controllo, ASCII esteso e Unicode; analogico e digitale, campionamento e quantizzazione; pixel, scala di grigio, colore RGB, risoluzione e spazio in memoria, dpi e megapixel, zoom e filtro negativo, con esercizi e soluzioni.
+- **[1C_INFO_InformaticaEReti_UD02_L01.pdf](1C_INFO_InformaticaEReti_UD02_L01.pdf)**: come si codificano testo e immagini, dal codice ASCII a Unicode e dall’analogico al digitale fino ai pixel e ai colori RGB, con esercizi e soluzioni.
+- **[1C_INFO_InformaticaEReti_UD02_L02.pdf](1C_INFO_InformaticaEReti_UD02_L02.pdf)**: come si trasformano in bit suoni e video, quanto pesano i file e come si comprimono, con esercizi, soluzioni e una prova da fare con lo smartphone.
