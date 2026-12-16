@@ -12,6 +12,7 @@ Argomenti dell’unità:
 - ASCII esteso, Unicode e UTF-8.
 - Segnale analogico e digitale; campionamento e quantizzazione.
 - Pixel, immagini in bianco e nero, scala di grigio e colore RGB a 24 bit.
+- Canali RGB di un’immagine, sintesi additiva, colori complementari e istogramma.
 - Risoluzione e spazio in memoria, dpi e megapixel; interpolazione e filtri.
 - Suono digitale: frequenza di campionamento, profondità di bit e peso di un file audio.
 - Video digitale: fotogrammi, frame rate, risoluzione e scansione progressiva e interlacciata.
@@ -20,4 +21,6 @@ Argomenti dell’unità:
 Materiale disponibile:
 
 - **[1C_INFO_InformaticaEReti_UD02_L01.pdf](1C_INFO_InformaticaEReti_UD02_L01.pdf)**: come si codificano testo e immagini, dal codice ASCII a Unicode e dall’analogico al digitale fino ai pixel e ai colori RGB, con esercizi e soluzioni.
+- **[1C_INFO_InformaticaEReti_UD02_L01_Approfondimento.pdf](1C_INFO_InformaticaEReti_UD02_L01_Approfondimento.pdf)**: come si divide un’immagine RGB nei tre canali, cosa succede se se ne toglie uno e come si legge l’istogramma, con la foto di una tazza come esempio.
 - **[1C_INFO_InformaticaEReti_UD02_L02.pdf](1C_INFO_InformaticaEReti_UD02_L02.pdf)**: come si trasformano in bit suoni e video, quanto pesano i file e come si comprimono, con esercizi, soluzioni e una prova da fare con lo smartphone.
+- **[ImageRGB_Python](ImageRGB_Python/)**: un programma in Python per separare un’immagine nei canali rosso, verde e blu, con alcune immagini da provare e i risultati già pronti.
